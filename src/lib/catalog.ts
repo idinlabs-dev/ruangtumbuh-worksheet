@@ -22,9 +22,34 @@ export type CatalogItem = {
   includes: string[];
   bonus: string;
   badge?: string;
+  buyUrl?: string;
+  cover?: string;
 };
 
 export const CATALOG: CatalogItem[] = [
+  {
+    slug: "paket-worksheet-edukasi-anak",
+    title: "Paket Worksheet Edukasi Anak",
+    category: "Motorik",
+    ages: "3–7 tahun",
+    minAge: 3,
+    maxAge: 7,
+    pages: 10,
+    activities: 10,
+    price: 20000,
+    topic: "berhitung",
+    level: "mudah",
+    accent: "#e63946",
+    soft: "#fff0f2",
+    summary: "Worksheet siap cetak: tracing, mengenal bentuk, berhitung, dan motorik halus untuk anak usia dini.",
+    description: "Paket worksheet edukasi anak siap cetak 10 halaman A4 untuk orang tua, guru, dan pendidik. Aktivitas tracing, mengenal bentuk, berhitung, dan motorik halus yang seru — file PDF langsung bisa diunduh setelah pembayaran, tinggal cetak dan pakai.",
+    skills: ["Motorik halus", "Mengenal bentuk", "Berhitung awal"],
+    includes: ["10 halaman worksheet A4 siap cetak", "Aktivitas tracing & bentuk", "Latihan berhitung bergambar", "File PDF langsung unduh"],
+    bonus: "Siap cetak berulang untuk latihan di rumah atau kelas.",
+    badge: "Siap cetak",
+    buyUrl: "https://lynk.id/idincode/nmx4k4j33jwl",
+    cover: "/images/worksheet-edukasi-anak.jpg",
+  },
   {
     slug: "petualangan-angka-1-10",
     title: "Petualangan Angka 1–10",
