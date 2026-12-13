@@ -7,10 +7,10 @@ const jakarta = Plus_Jakarta_Sans({ subsets: ["latin"], variable: "--font-jakart
 const fraunces = Fraunces({ subsets: ["latin"], variable: "--font-fraunces", style: ["normal", "italic"], display: "swap" });
 
 export const metadata: Metadata = {
-  title: { default: "RuangTumbuh — Worksheet & Aktivitas Edukasi Anak", template: "%s · RuangTumbuh" },
+  title: { default: "LibraryRoxy — Worksheet & Aktivitas Edukasi Anak", template: "%s · LibraryRoxy" },
   description: "Buat worksheet edukasi anak usia 4–9 tahun: numerasi, literasi, motorik, dan logika. Personalisasi, simpan, dan unduh PDF A4 lengkap dengan kunci jawaban.",
   keywords: ["worksheet anak", "edukasi anak", "lembar kerja TK", "lembar kerja SD", "aktivitas edukatif", "printable anak"],
-  openGraph: { title: "RuangTumbuh — Satu lembar, satu langkah bertumbuh", description: "Materi dan worksheet siap pakai untuk orang tua, guru, dan pendidik.", locale: "id_ID", type: "website" },
+  openGraph: { title: "LibraryRoxy — Satu lembar, satu langkah bertumbuh", description: "Materi dan worksheet siap pakai untuk orang tua, guru, dan pendidik.", locale: "id_ID", type: "website" },
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {

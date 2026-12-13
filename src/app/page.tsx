@@ -43,7 +43,7 @@ export default function HomePage() {
           <div><p className="text-[10px] font-bold uppercase tracking-[0.15em] text-[#ffd52e]">Jelajahi</p><nav className="mt-4 flex flex-col gap-3 text-xs text-white/75"><a href="#produk-digital" className="transition hover:text-white">Produk digital</a><a href="#paket" className="transition hover:text-white">Paket belajar</a><a href="#studio" className="transition hover:text-white">Worksheet Studio</a><a href="#cara-kerja" className="transition hover:text-white">Cara kerja</a><a href="#untuk-anda" className="transition hover:text-white">Untuk pendidik</a></nav></div>
           <div><p className="text-[10px] font-bold uppercase tracking-[0.15em] text-[#ffd52e]">Informasi</p><nav className="mt-4 flex flex-col gap-3 text-xs text-white/75"><a href="#faq" className="transition hover:text-white">Lisensi penggunaan</a><a href="#faq" className="transition hover:text-white">Panduan mencetak</a><a href="#faq" className="transition hover:text-white">Privasi perangkat</a><a href="#beranda" className="inline-flex items-center gap-1 transition hover:text-white">Kembali ke atas <ArrowUpRight size={12} /></a></nav></div>
         </div>
-        <div className="flex flex-col justify-between gap-3 pt-7 text-[10px] text-white/45 sm:flex-row"><p>© 2026 RuangTumbuh. Dibuat untuk proses, bukan sekadar hasil.</p><p>Bahasa Indonesia · A4 · Ramah reduced-motion</p></div>
+        <div className="flex flex-col justify-between gap-3 pt-7 text-[10px] text-white/45 sm:flex-row"><p>© 2026 LibraryRoxy. Dibuat untuk proses, bukan sekadar hasil.</p><p>Bahasa Indonesia · A4 · Ramah reduced-motion</p></div>
       </div>
     </footer>
   </main>;
