@@ -1,7 +1,6 @@
 import { ArrowRight, ArrowUpRight, Check, FileDown, Layers3, Palette, ShieldCheck } from "lucide-react";
 import { SiteHeader, Logo } from "@/components/SiteHeader";
 import { Hero } from "@/components/Hero";
-import { DigitalProductsBanner } from "@/components/DigitalProductsBanner";
 import { Catalog } from "@/components/Catalog";
 import { ProcessScene } from "@/components/ProcessScene";
 import { WorksheetStudio } from "@/components/WorksheetStudio";
@@ -21,7 +20,6 @@ export default function HomePage() {
         { icon: ShieldCheck, value: "Tanpa akun", label: "Langsung bisa berkarya", color: "text-[#109b6c]" },
       ].map((item, index) => <div key={item.value} className={`flex items-center gap-3 py-6 sm:gap-4 sm:py-7 ${index > 0 ? "lg:border-l lg:border-[#0093dd]/10 lg:pl-8" : ""} ${index % 2 === 1 ? "pl-4 lg:pl-8" : ""}`}><item.icon size={20} className={`shrink-0 ${item.color}`} /><div><p className="text-sm font-black text-[#0f2d52] sm:text-base">{item.value}</p><p className="mt-0.5 text-[9px] text-[#5c7896] sm:text-[11px]">{item.label}</p></div></div>)}</div>
     </section>
-    <DigitalProductsBanner />
     <Catalog />
     <ProcessScene />
     <WorksheetStudio />
