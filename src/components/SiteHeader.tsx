@@ -12,9 +12,9 @@ const LINKS = [
 ];
 
 export function Logo({ light = false }: { light?: boolean }) {
-  return <a href="#beranda" aria-label="RuangTumbuh, kembali ke beranda" className={`group inline-flex items-center gap-2.5 font-black tracking-[-0.04em] ${light ? "text-white" : "text-[#0f2d52]"}`}>
+  return <a href="#beranda" aria-label="LibraryRoxy, kembali ke beranda" className={`group inline-flex items-center gap-2.5 font-black tracking-[-0.04em] ${light ? "text-white" : "text-[#0f2d52]"}`}>
     <svg width="34" height="34" viewBox="0 0 34 34" fill="none" aria-hidden="true"><rect width="34" height="34" rx="11" fill={light ? "#FFD52E" : "#0093DD"} /><path d="M17 25V13M17 17c-5 0-8-3-8-8 5 0 8 3 8 8Zm0 4c5 0 8-3 8-8-5 0-8 3-8 8Z" stroke={light ? "#0F2D52" : "#FFFFFF"} strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round" /></svg>
-    <span className="text-[19px]">ruang<span className={light ? "text-[#ffd52e]" : "text-[#0093dd]"}>tumbuh</span></span>
+    <span className="text-[19px]">Library<span className={light ? "text-[#ffd52e]" : "text-[#0093dd]"}>Roxy</span></span>
   </a>;
 }
 

@@ -197,7 +197,7 @@ export function WorksheetStudio() {
     try {
       const [{ jsPDF }] = await Promise.all([import("jspdf"), import("svg2pdf.js")]);
       const pdf = new jsPDF({ orientation: "portrait", unit: "mm", format: "a4", compress: true });
-      pdf.setProperties({ title: worksheet.title, subject: worksheet.skill, creator: "RuangTumbuh Worksheet Studio" });
+      pdf.setProperties({ title: worksheet.title, subject: worksheet.skill, creator: "LibraryRoxy Worksheet Studio" });
       await pdf.svg(childExportRef.current, { x: 0, y: 0, width: 210, height: 297 });
       if (config.includeAnswerKey) {
         pdf.addPage("a4", "portrait");
